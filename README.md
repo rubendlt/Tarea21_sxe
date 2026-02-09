@@ -1,4 +1,4 @@
-Apartado 1: tenemos el código en el controller del módulo
+Apartado 1: el código lo hice en el módulo del hospital, en el controller
 
 <img width="910" height="472" alt="Captura desde 2026-02-09 13-02-38" src="https://github.com/user-attachments/assets/daa49c11-6947-43f7-9ef3-6a772be0085f" />
 
